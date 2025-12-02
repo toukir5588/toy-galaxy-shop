@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@plugin "daisyui"{
+   themes: light --default;
+}
+
+a.active{
+   color:aqua;
+   
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  width: 25px !important; 
+  height: 25px !important; 
+  color:  border-pink-600 !important;
+  --swiper-navigation-color: #ec4899 !important;
+  --swiper-navigation-size: 24px !important; 
+}
